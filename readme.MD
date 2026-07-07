@@ -155,3 +155,9 @@ Rating based on Bugs severity
 Blocker/Critical bugs push rating down fast
 
 ➡️ Reliability = stability of the app
+---------------
+mvn -v
+node --version
+java --version
+python --version
+-----------------

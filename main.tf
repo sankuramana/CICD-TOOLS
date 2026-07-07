@@ -3,7 +3,7 @@ resource "aws_instance" "jenkins" {
   ami           = local.ami_id
   instance_type = "t3.small"
   vpc_security_group_ids = [aws_security_group.main.id]
-  subnet_id = "subnet-0a6d96fa05d2a954f" #replace your Subnet in default VPC
+  subnet_id = "subnet-077b59a207e177ce2" #replace your Subnet in default VPC
 
   # need more for terraform
   root_block_device {
@@ -23,7 +23,7 @@ resource "aws_instance" "jenkins_agent" {
   ami           = local.ami_id
   instance_type = "t3.small"
   vpc_security_group_ids = [aws_security_group.main.id]
-  subnet_id = "subnet-0a6d96fa05d2a954f" #replace your Subnet
+  subnet_id = "subnet-0ac38510e93098724" #replace your Subnet
 
   # need more for terraform
   root_block_device {
